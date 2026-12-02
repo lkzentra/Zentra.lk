@@ -1,0 +1,1411 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zentra.lk — Corporate Gift Packs, Custom Merch &amp; Personal Gifting</title>
+  <meta
+    name="description"
+    content="Zentra.lk offers fixed gift packs, custom gift box builder, printed t-shirts, wristbands, mugs, photo frames, graduation specials, and bulk corporate items across Sri Lanka."
+  />
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // Configure Zentra.lk brand colors and typography
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            studio: '#F7F8FA',
+            navy: {
+              DEFAULT: '#1E355E',
+              dark: '#142442',
+              light: '#2A477A',
+            },
+            coral: {
+              DEFAULT: '#F05A3B',
+              dark: '#D84729',
+              soft: '#FFF1EE',
+            },
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Base styling for smooth responsive layout without horizontal overflow */
+    html,
+    body {
+      background-color: #F7F8FA;
+      color: #1E355E;
+      overflow-x: hidden;
+    }
+
+    .font-display {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    /* Clean scrollbar styling for modals */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F7F8FA;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #CBD5E1;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94A3B8;
+    }
+  </style>
+</head>
+<body class="bg-studio text-navy antialiased selection:bg-coral selection:text-white">
+
+  <!-- ===================================================================== -->
+  <!-- TOP NAVIGATION BAR                                                    -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between py-3 gap-3">
+        <!-- Brand Identity + 44x44 Logo Box -->
+        <a href="#top" class="flex items-center gap-3 group focus:outline-none min-w-0">
+          <div class="w-[44px] h-[44px] rounded-xl bg-white border border-slate-200 shadow-xs flex items-center justify-center overflow-hidden shrink-0">
+            <img
+              src="images/zentra-logo.jpg"
+              alt="Zentra.lk Logo"
+              class="w-full h-full object-contain"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <!-- Clean Coral-Orange 'Z' Mark Fallback on White Background -->
+            <div style="display:none;" class="w-full h-full bg-white items-center justify-center">
+              <svg viewBox="0 0 44 44" class="w-8 h-8" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="44" height="44" rx="8" fill="#FFFFFF" />
+                <path d="M12 12H32L14 32H32" stroke="#F05A3B" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+          </div>
+          <div class="truncate">
+            <span class="font-display font-extrabold text-xl tracking-tight text-navy block leading-none">
+              Zentra<span class="text-coral">.lk</span>
+            </span>
+            <span class="text-[11px] font-medium text-slate-500 tracking-wide uppercase block mt-0.5 truncate">
+              Office &amp; Custom Gifting
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden xl:flex items-center gap-6 text-sm font-semibold text-slate-600">
+          <a href="#gift-packs" class="hover:text-coral transition-colors">Gift Packs</a>
+          <a href="#tshirts" class="hover:text-coral transition-colors">T-Shirts</a>
+          <a href="#wristbands" class="hover:text-coral transition-colors">Wristbands</a>
+          <a href="#mugs" class="hover:text-coral transition-colors">Mugs</a>
+          <a href="#frames-prints" class="hover:text-coral transition-colors">Frames &amp; Prints</a>
+          <a href="#graduation" class="hover:text-coral transition-colors">Graduation</a>
+          <a href="#occasions" class="hover:text-coral transition-colors">Occasions</a>
+          <a href="#other-items" class="hover:text-coral transition-colors">Other</a>
+        </nav>
+
+        <!-- Single Ordering Channel (WhatsApp 078 111 7086) + Mobile Menu Trigger -->
+        <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+          <a
+            href="https://wa.me/94781117086?text=Hello%20Zentra.lk!%20I%20would%20like%20to%20inquire%20about%20an%20order."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 bg-coral hover:bg-coral-dark text-white font-semibold text-xs sm:text-sm px-3.5 sm:px-4 py-2.5 rounded-xl shadow-xs transition-all active:scale-[0.98]"
+          >
+            <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20.52 3.48A11.86 11.86 0 0 0 12.07 0C5.5 0 .16 5.34.16 11.91c0 2.1.55 4.15 1.59 5.96L0 24l6.31-1.65a11.86 11.86 0 0 0 5.75 1.47h.01c6.57 0 11.91-5.34 11.91-11.91 0-3.18-1.24-6.17-3.46-8.43ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.46-4.44 9.89-9.89 9.89Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z" />
+            </svg>
+            <span>078 111 7086</span>
+          </a>
+
+          <button
+            type="button"
+            id="mobile-menu-toggle"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            class="xl:hidden p-2.5 rounded-xl border border-slate-200 text-navy hover:bg-slate-100 transition-colors"
+          >
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-menu" class="hidden xl:hidden pb-4 pt-2 border-t border-slate-100">
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-sm font-semibold text-slate-700">
+          <a href="#gift-packs" class="px-3 py-2 rounded-xl hover:bg-slate-100 hover:text-coral">Fixed Gift Packs</a>
+          <a href="#tshirts" class="px-3 py-2 rounded-xl hover:bg-slate-100 hover:text-coral">T-Shirts</a>
+          <a href="#wristbands" class="px-3 py-2 rounded-xl hover:bg-slate-100 hover:text-coral">Wristbands</a>
+          <a href="#mugs" class="px-3 py-2 rounded-xl hover:bg-slate-100 hover:text-coral">Mugs</a>
+          <a href="#frames-prints" class="px-3 py-2 rounded-xl hover:bg-slate-100 hover:text-coral">Frames &amp; Prints</a>
+          <a href="#graduation" class="px-3 py-2 rounded-xl hover:bg-slate-100 hover:text-coral">Graduation</a>
+          <a href="#occasions" class="px-3 py-2 rounded-xl hover:bg-slate-100 hover:text-coral">Occasions</a>
+          <a href="#other-items" class="px-3 py-2 rounded-xl hover:bg-slate-100 hover:text-coral">Other (Bulk)</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- MAIN CONTENT                                                          -->
+  <!-- ===================================================================== -->
+  <main id="top">
+    <!-- HERO SECTION -->
+    <section class="pt-8 pb-12 sm:pt-12 sm:pb-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-white rounded-3xl border border-slate-200/80 shadow-xs p-6 sm:p-10 lg:p-12">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+            <!-- Hero Copy -->
+            <div class="lg:col-span-6 space-y-6">
+              <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-coral-soft text-coral text-xs font-bold tracking-wide uppercase">
+                <span class="w-2 h-2 rounded-full bg-coral"></span>
+                Corporate Gifting &amp; Custom Merch • Sri Lanka
+              </div>
+
+              <h1 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-[44px] text-navy leading-[1.15] tracking-tight">
+                Structured Office Gift Packs &amp; Custom Branded Essentials
+              </h1>
+
+              <p class="text-slate-600 text-base sm:text-lg leading-relaxed">
+                Explore our fixed gift packs with notebooks, pens, flasks, card holders, and keychains — or build your own box, customize apparel and keepsakes, and place bulk item orders directly via WhatsApp.
+              </p>
+
+              <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-1">
+                <a
+                  href="#gift-packs"
+                  class="inline-flex items-center justify-center gap-2 bg-navy hover:bg-navy-dark text-white font-semibold px-6 py-3.5 rounded-2xl shadow-xs transition-all text-sm sm:text-base"
+                >
+                  <span>Browse Fixed Gift Packs</span>
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                  </svg>
+                </a>
+
+                <button
+                  type="button"
+                  onclick="openCustomBuilderModal()"
+                  class="inline-flex items-center justify-center gap-2 bg-coral hover:bg-coral-dark text-white font-semibold px-6 py-3.5 rounded-2xl shadow-xs transition-all text-sm sm:text-base"
+                >
+                  <span>Create Your Own Gift Box</span>
+                </button>
+              </div>
+
+              <div class="grid grid-cols-3 gap-4 pt-4 border-t border-slate-100 text-xs sm:text-sm">
+                <div>
+                  <p class="font-display font-bold text-navy text-base sm:text-lg">Fixed Gift</p>
+                  <p class="text-slate-500">Zero Food Items</p>
+                </div>
+                <div>
+                  <p class="font-display font-bold text-navy text-base sm:text-lg">Default Box</p>
+                  <p class="text-slate-500">Base Container Only</p>
+                </div>
+                <div>
+                  <p class="font-display font-bold text-coral text-base sm:text-lg">078 111 7086</p>
+                  <p class="text-slate-500">WhatsApp Ordering</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Hero Visual Slot -->
+            <div class="lg:col-span-6">
+              <div class="relative rounded-2xl overflow-hidden bg-studio border border-slate-200/80 aspect-[4/3]">
+                <img
+                  src="images/hero-zentra.jpg"
+                  alt="Zentra.lk Corporate Gift Boxes and Branded Merchandise"
+                  class="w-full h-full object-cover"
+                  onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                />
+                <div
+                  style="display:none;"
+                  class="w-full h-full flex-col items-center justify-center p-8 text-center bg-gradient-to-br from-[#F7F8FA] via-white to-[#EEF2F7]"
+                >
+                  <div class="w-16 h-16 rounded-2xl bg-white border border-slate-200 shadow-xs flex items-center justify-center mb-3">
+                    <svg viewBox="0 0 44 44" class="w-10 h-10" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                      <rect width="44" height="44" rx="10" fill="#FFFFFF" />
+                      <path d="M12 12H32L14 32H32" stroke="#F05A3B" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </div>
+                  <p class="font-display font-bold text-navy text-base">Zentra.lk Studio Showcase</p>
+                  <p class="text-xs text-slate-500 mt-1">Image slot: <code class="text-navy">images/hero-zentra.jpg</code></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SECTION 1: FIXED GIFT PACKS + OPTION 8 CUSTOM BUILDER              -->
+    <!-- =================================================================== -->
+    <section id="gift-packs" class="py-12 sm:py-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-coral">Fixed Gift • Office Sets</span>
+            <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-navy mt-1">
+              Fixed Gift Packs &amp; Custom Box Builder
+            </h2>
+            <p class="text-slate-600 text-sm sm:text-base mt-2 max-w-3xl">
+              Every fixed gift pack uses the presentation gift box as its default base container (included automatically and never counted or added as a separate item). All packs feature office/corporate essentials only — zero food or sweet items.
+            </p>
+          </div>
+
+          <div class="inline-flex items-center gap-2 bg-white border border-slate-200 px-4 py-2.5 rounded-2xl text-xs font-semibold text-navy shrink-0 self-start md:self-auto">
+            <span class="w-2.5 h-2.5 rounded-full bg-navy"></span>
+            <span>Gift Box = Default Base (Not Counted as an Item)</span>
+          </div>
+        </div>
+
+        <div id="gift-packs-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Populated dynamically via JavaScript (7 Fixed Packs + Option 8 Builder Card) -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SECTION 2: T-SHIRTS                                                 -->
+    <!-- =================================================================== -->
+    <section id="tshirts" class="py-12 sm:py-16 border-t border-slate-200/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-8">
+          <span class="text-xs font-bold uppercase tracking-wider text-coral">Custom Apparel</span>
+          <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-navy mt-1">T-Shirts</h2>
+          <p class="text-slate-600 text-sm sm:text-base mt-1">
+            Batch, team, promotional, and custom-printed t-shirts ordered directly via WhatsApp.
+          </p>
+        </div>
+        <div id="tshirts-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SECTION 3: WRISTBANDS                                               -->
+    <!-- =================================================================== -->
+    <section id="wristbands" class="py-12 sm:py-16 border-t border-slate-200/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-8">
+          <span class="text-xs font-bold uppercase tracking-wider text-coral">Event &amp; Brand Merch</span>
+          <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-navy mt-1">Wristbands</h2>
+          <p class="text-slate-600 text-sm sm:text-base mt-1">
+            Silicone, woven fabric, and custom-branded wristbands for events, campaigns, and communities.
+          </p>
+        </div>
+        <div id="wristbands-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SECTION 4: MUGS                                                     -->
+    <!-- =================================================================== -->
+    <section id="mugs" class="py-12 sm:py-16 border-t border-slate-200/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-8">
+          <span class="text-xs font-bold uppercase tracking-wider text-coral">Custom Drinkware</span>
+          <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-navy mt-1">Mugs</h2>
+          <p class="text-slate-600 text-sm sm:text-base mt-1">
+            Classic white, two-tone, magic heat-reveal, and couple mugs customized to order.
+          </p>
+        </div>
+        <div id="mugs-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SECTION 5: PHOTO FRAMES & MEMORY PRINTS                              -->
+    <!-- =================================================================== -->
+    <section id="frames-prints" class="py-12 sm:py-16 border-t border-slate-200/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-8">
+          <span class="text-xs font-bold uppercase tracking-wider text-coral">Keepsakes &amp; Prints</span>
+          <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-navy mt-1">
+            Photo Frames &amp; Memory Prints
+          </h2>
+          <p class="text-slate-600 text-sm sm:text-base mt-1">
+            Tabletop frames, collage wall frames, custom greeting cards, and mini/polaroid prints.
+          </p>
+        </div>
+        <div id="frames-prints-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SECTION 6: CONVOCATION & GRADUATION SPECIALS                        -->
+    <!-- =================================================================== -->
+    <section id="graduation" class="py-12 sm:py-16 border-t border-slate-200/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-8">
+          <span class="text-xs font-bold uppercase tracking-wider text-coral">Graduation Milestones</span>
+          <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-navy mt-1">
+            Convocation &amp; Graduation Specials
+          </h2>
+          <p class="text-slate-600 text-sm sm:text-base mt-1">
+            Graduation bouquets, graduation teddy keepsakes, and personalized convocation gift sets.
+          </p>
+        </div>
+        <div id="graduation-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SECTION 7: OCCASIONS SCHEDULE                                       -->
+    <!-- =================================================================== -->
+    <section id="occasions" class="py-12 sm:py-16 border-t border-slate-200/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-8">
+          <span class="text-xs font-bold uppercase tracking-wider text-coral">Event &amp; Milestone Planning</span>
+          <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-navy mt-1">
+            Occasions Schedule
+          </h2>
+          <p class="text-slate-600 text-sm sm:text-base mt-1">
+            Schedule orders in advance for birthdays, anniversaries, graduations, and corporate dates.
+          </p>
+        </div>
+        <div id="occasions-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SECTION 8: OTHER — INDIVIDUAL ITEMS IN ANY DESIRED QUANTITY         -->
+    <!-- =================================================================== -->
+    <section id="other-items" class="py-12 sm:py-16 border-t border-slate-200/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-coral">Individual Items • Custom Quantities</span>
+            <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-navy mt-1">
+              Other
+            </h2>
+            <p class="text-slate-600 text-sm sm:text-base mt-2 max-w-3xl">
+              Order individual items for bulk or multi-unit needs rather than single gift sets. Type any quantity you want when ordering — no fixed pack or minimum quantity is enforced.
+            </p>
+          </div>
+
+          <div class="inline-flex items-center gap-2 bg-white border border-slate-200 px-4 py-2.5 rounded-2xl text-xs font-semibold text-navy shrink-0 self-start md:self-auto">
+            <span class="w-2.5 h-2.5 rounded-full bg-coral"></span>
+            <span>Enter Any Quantity • Direct WhatsApp Order</span>
+          </div>
+        </div>
+
+        <div id="other-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- FOOTER                                                                -->
+  <!-- ===================================================================== -->
+  <footer class="bg-navy text-white mt-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+        <!-- Brand Column + 44x44 Logo Box -->
+        <div class="space-y-3">
+          <div class="flex items-center gap-3">
+            <div class="w-[44px] h-[44px] rounded-xl bg-white p-0.5 flex items-center justify-center overflow-hidden shrink-0">
+              <img
+                src="images/zentra-logo.jpg"
+                alt="Zentra.lk Logo"
+                class="w-full h-full object-contain rounded-lg"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+              />
+              <div style="display:none;" class="w-full h-full bg-white items-center justify-center rounded-lg">
+                <svg viewBox="0 0 44 44" class="w-8 h-8" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect width="44" height="44" rx="8" fill="#FFFFFF" />
+                  <path d="M12 12H32L14 32H32" stroke="#F05A3B" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+            </div>
+            <div>
+              <span class="font-display font-extrabold text-xl tracking-tight text-white block leading-none">
+                Zentra<span class="text-coral">.lk</span>
+              </span>
+              <span class="text-xs text-slate-300">Corporate &amp; Personal Gifting</span>
+            </div>
+          </div>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            Office gift packs, custom gift boxes, apparel, keepsakes, and individual bulk items ordered via WhatsApp.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="space-y-2.5 text-sm">
+          <p class="font-display font-bold text-white uppercase tracking-wider text-xs">Sections</p>
+          <ul class="space-y-2 text-slate-300">
+            <li><a href="#gift-packs" class="hover:text-coral transition-colors">Fixed Gift Packs</a></li>
+            <li><a href="#tshirts" class="hover:text-coral transition-colors">T-Shirts &amp; Wristbands</a></li>
+            <li><a href="#mugs" class="hover:text-coral transition-colors">Mugs &amp; Photo Frames</a></li>
+            <li><a href="#graduation" class="hover:text-coral transition-colors">Graduation &amp; Occasions</a></li>
+            <li><a href="#other-items" class="hover:text-coral transition-colors">Other (Individual Bulk Items)</a></li>
+          </ul>
+        </div>
+
+        <!-- Single Ordering Channel (WhatsApp 078 111 7086) -->
+        <div class="space-y-3 text-sm">
+          <p class="font-display font-bold text-white uppercase tracking-wider text-xs">WhatsApp Ordering</p>
+          <div>
+            <a
+              href="https://wa.me/94781117086?text=Hello%20Zentra.lk!%20I%20would%20like%20to%20place%20an%20order."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 bg-coral hover:bg-coral-dark text-white font-semibold px-4 py-2.5 rounded-xl transition-colors"
+            >
+              <span>WhatsApp: 078 111 7086</span>
+            </a>
+          </div>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            All orders, custom gift box selections, and quantity inquiries are handled directly on WhatsApp at <strong class="text-white">078 111 7086</strong>.
+          </p>
+        </div>
+      </div>
+
+      <div class="border-t border-white/10 mt-10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-400">
+        <p>&copy; <span id="footer-year"></span> Zentra.lk. All rights reserved.</p>
+        <p>Ordering Channel: 078 111 7086</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL 1: STANDARD / FIXED PACK / "OTHER" QUANTITY ORDER MODAL         -->
+  <!-- ===================================================================== -->
+  <div
+    id="order-modal"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-navy/60 backdrop-blur-xs p-4"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="order-modal-title"
+  >
+    <div class="bg-white rounded-3xl max-w-lg w-full border border-slate-200 shadow-2xl overflow-hidden">
+      <div class="flex items-center justify-between px-6 py-4 border-b border-slate-100 bg-studio">
+        <div>
+          <span id="order-modal-badge" class="text-[11px] font-bold uppercase tracking-wider text-coral">Order Details</span>
+          <h3 id="order-modal-title" class="font-display font-extrabold text-lg sm:text-xl text-navy">Item Title</h3>
+        </div>
+        <button
+          type="button"
+          onclick="closeOrderModal()"
+          aria-label="Close order modal"
+          class="p-2 rounded-xl text-slate-500 hover:text-navy hover:bg-slate-200/70 transition-colors"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <form id="order-modal-form" class="p-6 space-y-4">
+        <!-- Included Items Box (For 7 Fixed Gift Packs; Base Box Not Counted as Item) -->
+        <div id="order-pack-items-panel" class="hidden bg-studio border border-slate-200/80 rounded-2xl p-4">
+          <p class="text-xs font-bold uppercase tracking-wider text-navy">
+            Pack Items (Gift Box Included as Default Base — Not Counted as an Item):
+          </p>
+          <ul id="order-pack-items-list" class="mt-2 text-sm text-slate-700 space-y-1 list-disc list-inside"></ul>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label for="order-quantity-input" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
+              <span id="order-quantity-label">Quantity</span>
+            </label>
+            <input
+              type="number"
+              id="order-quantity-input"
+              min="1"
+              step="1"
+              placeholder="Enter quantity"
+              required
+              class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-navy font-semibold focus:outline-none focus:border-coral"
+            />
+            <p id="order-quantity-note" class="hidden text-[11px] text-slate-500 mt-1">
+              Type any quantity you want (no fixed or minimum quantity enforced).
+            </p>
+          </div>
+
+          <div>
+            <label for="order-needed-by" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
+              Needed By Date (Optional)
+            </label>
+            <input
+              type="date"
+              id="order-needed-by"
+              class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-navy font-medium focus:outline-none focus:border-coral"
+            />
+          </div>
+        </div>
+
+        <div>
+          <label for="order-custom-notes" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
+            Customization / Branding Notes (Optional)
+          </label>
+          <textarea
+            id="order-custom-notes"
+            rows="3"
+            placeholder="Add logo placement, color preferences, names, or delivery notes..."
+            class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-navy text-sm focus:outline-none focus:border-coral"
+          ></textarea>
+        </div>
+
+        <div class="flex flex-col-reverse sm:flex-row items-stretch sm:items-center justify-end gap-2.5 pt-2">
+          <button
+            type="button"
+            onclick="closeOrderModal()"
+            class="px-5 py-3 rounded-xl border border-slate-200 text-slate-600 font-semibold text-sm hover:bg-slate-50 transition-colors"
+          >
+            Cancel
+          </button>
+          <button
+            type="submit"
+            class="px-5 py-3 rounded-xl bg-coral hover:bg-coral-dark text-white font-semibold text-sm shadow-xs transition-colors"
+          >
+            Send Order on WhatsApp (078 111 7086)
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL 2: OPTION 8 — CREATE YOUR OWN GIFT BOX BUILDER MODAL            -->
+  <!-- ===================================================================== -->
+  <div
+    id="builder-modal"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-navy/60 backdrop-blur-xs p-4"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="builder-modal-title"
+  >
+    <div class="bg-white rounded-3xl max-w-xl w-full border border-slate-200 shadow-2xl overflow-hidden max-h-[90vh] flex flex-col">
+      <div class="flex items-center justify-between px-6 py-4 border-b border-slate-100 bg-studio shrink-0">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-coral">Option 8 • Custom Builder</span>
+          <h3 id="builder-modal-title" class="font-display font-extrabold text-lg sm:text-xl text-navy">
+            Create Your Own Gift Box
+          </h3>
+        </div>
+        <button
+          type="button"
+          onclick="closeCustomBuilderModal()"
+          aria-label="Close custom gift box builder"
+          class="p-2 rounded-xl text-slate-500 hover:text-navy hover:bg-slate-200/70 transition-colors"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <form id="builder-form" class="p-6 space-y-5 overflow-y-auto">
+        <!-- Default Base Container Notice (Never Counted as a Separate Item) -->
+        <div class="bg-navy/5 border border-navy/15 rounded-2xl p-4">
+          <p class="text-xs font-bold uppercase tracking-wider text-navy">Default Base Container Included</p>
+          <p class="text-xs sm:text-sm text-slate-600 mt-1">
+            The <strong>Presentation Gift Box</strong> is automatically included as your base container and is <strong>not</strong> counted or added as a separate item. Select the items you want inside:
+          </p>
+        </div>
+
+        <!-- Selectable Items (No Food/Sweet Items) -->
+        <div>
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-bold uppercase tracking-wider text-slate-600">
+              Select Items for Inside the Box
+            </span>
+            <span id="builder-selected-count" class="text-xs font-bold text-coral">0 items selected</span>
+          </div>
+
+          <div id="builder-items-container" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            <!-- Checkboxes rendered via JS -->
+          </div>
+          <p id="builder-validation-msg" class="hidden text-xs font-semibold text-coral mt-2">
+            Please select at least one item to place inside your gift box.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label for="builder-box-qty" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
+              Number of Gift Boxes
+            </label>
+            <input
+              type="number"
+              id="builder-box-qty"
+              min="1"
+              step="1"
+              placeholder="Enter box count"
+              required
+              class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-navy font-semibold focus:outline-none focus:border-coral"
+            />
+          </div>
+
+          <div>
+            <label for="builder-needed-by" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
+              Needed By Date (Optional)
+            </label>
+            <input
+              type="date"
+              id="builder-needed-by"
+              class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-navy font-medium focus:outline-none focus:border-coral"
+            />
+          </div>
+        </div>
+
+        <div>
+          <label for="builder-notes" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
+            Branding / Personalization Notes (Optional)
+          </label>
+          <textarea
+            id="builder-notes"
+            rows="2"
+            placeholder="Company logo, recipient names, color theme, or special notes..."
+            class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-navy text-sm focus:outline-none focus:border-coral"
+          ></textarea>
+        </div>
+
+        <div class="flex flex-col-reverse sm:flex-row items-stretch sm:items-center justify-end gap-2.5 pt-2 border-t border-slate-100">
+          <button
+            type="button"
+            onclick="closeCustomBuilderModal()"
+            class="px-5 py-3 rounded-xl border border-slate-200 text-slate-600 font-semibold text-sm hover:bg-slate-50 transition-colors"
+          >
+            Cancel
+          </button>
+          <button
+            type="submit"
+            class="px-5 py-3 rounded-xl bg-coral hover:bg-coral-dark text-white font-semibold text-sm shadow-xs transition-colors"
+          >
+            Send Custom Box on WhatsApp (078 111 7086)
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- APPLICATION DATA & INTERACTIVITY                                      -->
+  <!-- ===================================================================== -->
+  <script>
+    // Single WhatsApp ordering channel for Zentra.lk
+    const WHATSAPP_NUMBER = '94781117086';
+
+    // 7 Fixed Office Gift Packs (Zero food/sweet items; Gift Box is default base container)
+    const FIXED_OFFICE_PACKS = [
+      {
+        number: 'Pack 01',
+        name: 'Corporate Prestige Pack',
+        image: 'images/gift-corporate-prestige.jpg',
+        items: ['Notebook', 'Pen', 'Flask / Thermos Bottle'],
+        summary: 'Includes Notebook, Pen, and Flask / Thermos Bottle inside the default gift box.',
+      },
+      {
+        number: 'Pack 02',
+        name: 'Signature Gift Pack',
+        image: 'images/gift-signature.jpg',
+        items: ['Notebook', 'Pen', 'Card Holder', 'Keychain'],
+        summary: 'Includes Notebook, Pen, Card Holder, and Keychain inside the default gift box.',
+      },
+      {
+        number: 'Pack 03',
+        name: 'Executive Gift Pack',
+        image: 'images/gift-executive.jpg',
+        items: ['Notebook', 'Keychain', 'Pen'],
+        summary: 'Includes Notebook, Keychain, and Pen inside the default gift box.',
+      },
+      {
+        number: 'Pack 04',
+        name: 'Conference Essentials Pack',
+        image: 'images/gift-conference-essentials.jpg',
+        items: ['Notebook', 'Pen'],
+        summary: 'Includes Notebook and Pen inside the default gift box.',
+      },
+      {
+        number: 'Pack 05',
+        name: 'Client Appreciation Pack',
+        image: 'images/gift-client-appreciation.jpg',
+        items: ['Flask', 'Pen', 'Keychain'],
+        summary: 'Includes Flask, Pen, and Keychain inside the default gift box.',
+      },
+      {
+        number: 'Pack 06',
+        name: 'Business Essentials Pack',
+        image: 'images/gift-business-essentials.jpg',
+        items: ['Pen', 'Card Holder', 'Keychain'],
+        summary: 'Includes Pen, Card Holder, and Keychain inside the default gift box.',
+      },
+      {
+        number: 'Pack 07',
+        name: 'Event Essentials Pack',
+        image: 'images/gift-event-essentials.jpg',
+        items: ['Pen', 'Keychain'],
+        summary: 'Includes Pen and Keychain inside the default gift box.',
+      },
+    ];
+
+    // Items available inside Option 8: Create Your Own Gift Box (Box itself is default base, not listed as an item)
+    const CUSTOM_BOX_ITEMS = [
+      'Notebook',
+      'Pen',
+      'Flask / Thermos Bottle',
+      'Card Holder',
+      'Keychain',
+      'Custom Mug',
+      'Photo Frame',
+      'Wristband',
+    ];
+
+    // Additional product & occasion sections
+    const CATALOG_SECTIONS = {
+      tshirts: [
+        {
+          name: 'Batch & Team T-Shirts',
+          image: 'images/tshirt-group-batch.jpg',
+          badge: 'Apparel',
+          description: 'Coordinated t-shirts for university batches, sports crews, and office teams.',
+        },
+        {
+          name: 'Event & Promotional T-Shirts',
+          image: 'images/tshirt-event-promo.jpg',
+          badge: 'Apparel',
+          description: 'Clean logo-printed event tees for activations, launches, and campaigns.',
+        },
+        {
+          name: 'Custom Print T-Shirts',
+          image: 'images/tshirt-custom-print.jpg',
+          badge: 'Apparel',
+          description: 'Personalized graphic and typography t-shirts made to your specifications.',
+        },
+      ],
+      wristbands: [
+        {
+          name: 'Silicone Wristbands',
+          image: 'images/wristband-silicone.jpg',
+          badge: 'Wristbands',
+          description: 'Flexible silicone bands with debossed, embossed, or printed messaging.',
+        },
+        {
+          name: 'Woven Fabric Wristbands',
+          image: 'images/wristband-fabric.jpg',
+          badge: 'Wristbands',
+          description: 'Textured woven event wristbands ideal for festivals, passes, and milestones.',
+        },
+        {
+          name: 'Custom Branded Wristbands',
+          image: 'images/wristband-custom.jpg',
+          badge: 'Wristbands',
+          description: 'Custom-colored bands tailored with your brand mark or event title.',
+        },
+      ],
+      mugs: [
+        {
+          name: 'Classic White Ceramic Mug',
+          image: 'images/mug-classic-white.jpg',
+          badge: 'Mugs',
+          description: 'Crisp white ceramic mug for office desks, giveaways, and custom prints.',
+        },
+        {
+          name: 'Two-Tone Accent Mug',
+          image: 'images/mug-two-tone.jpg',
+          badge: 'Mugs',
+          description: 'Ceramic mug with contrasting inner and handle accents in bold tones.',
+        },
+        {
+          name: 'Magic Heat-Reveal Mug',
+          image: 'images/mug-magic.jpg',
+          badge: 'Mugs',
+          description: 'Heat-sensitive mug that reveals your custom artwork when warm liquid is poured.',
+        },
+        {
+          name: 'Couple Mug Set',
+          image: 'images/mug-couple.jpg',
+          badge: 'Mugs',
+          description: 'Matching mug pair crafted for anniversaries, weddings, and special pairs.',
+        },
+      ],
+      framesPrints: [
+        {
+          name: 'Tabletop Photo Frame',
+          image: 'images/frame-tabletop.jpg',
+          badge: 'Frames & Prints',
+          description: 'Desk-ready framed print for home workspaces, gifts, and keepsakes.',
+        },
+        {
+          name: 'Collage Wall Frame',
+          image: 'images/frame-collage-wall.jpg',
+          badge: 'Frames & Prints',
+          description: 'Multi-photo wall layout designed to display connected memories together.',
+        },
+        {
+          name: 'Custom Greeting Cards',
+          image: 'images/cards-greeting.jpg',
+          badge: 'Frames & Prints',
+          description: 'Personalized cards with custom messages for milestones and celebrations.',
+        },
+        {
+          name: 'Polaroid & Mini Prints',
+          image: 'images/prints-polaroid-mini.jpg',
+          badge: 'Frames & Prints',
+          description: 'Compact photo prints for scrapbooks, pinboards, and gift add-ons.',
+        },
+      ],
+      graduation: [
+        {
+          name: 'Graduation Bouquet',
+          image: 'images/grad-bouquet.jpg',
+          badge: 'Graduation',
+          description: 'Celebratory graduation bouquet styled for convocation day photos and gifting.',
+        },
+        {
+          name: 'Graduation Teddy Bear',
+          image: 'images/grad-teddy.jpg',
+          badge: 'Graduation',
+          description: 'Keepsake plush bear dressed for graduation milestones and keepsake shelves.',
+        },
+        {
+          name: 'Graduation Gift Set',
+          image: 'images/grad-gift-set.jpg',
+          badge: 'Graduation',
+          description: 'Curated graduation gift set combining commemorative items for graduates.',
+        },
+      ],
+      occasions: [
+        {
+          name: 'Birthdays',
+          image: 'images/occasion-birthday.jpg',
+          badge: 'Schedule',
+          description: 'Plan ahead for birthday mugs, frames, apparel, and custom gift boxes.',
+        },
+        {
+          name: 'Anniversaries',
+          image: 'images/occasion-anniversary.jpg',
+          badge: 'Schedule',
+          description: 'Custom keepsakes, couple mugs, and framed prints prepared for anniversary dates.',
+        },
+        {
+          name: 'Graduations',
+          image: 'images/occasion-graduation.jpg',
+          badge: 'Schedule',
+          description: 'Advance bookings for convocation bouquets, bears, and graduation gifts.',
+        },
+        {
+          name: 'Corporate & Special Dates',
+          image: 'images/occasion-special-events.jpg',
+          badge: 'Schedule',
+          description: 'Scheduled office gift packs, conferences, wristbands, and bulk item orders.',
+        },
+      ],
+    };
+
+    // "Other" Section: 5 Individual Items Ordered with Any Customer-Typed Quantity
+    const OTHER_INDIVIDUAL_ITEMS = [
+      {
+        name: 'Flasks / Thermos Bottles',
+        image: 'images/other-flasks.jpg',
+        badge: 'Any Quantity',
+        description: 'Order individual flasks or thermos bottles in any quantity you need via WhatsApp.',
+      },
+      {
+        name: 'Notebooks',
+        image: 'images/other-notebooks.jpg',
+        badge: 'Any Quantity',
+        description: 'Order individual notebooks in any quantity you need for office or event use.',
+      },
+      {
+        name: 'Pens',
+        image: 'images/other-pens.jpg',
+        badge: 'Any Quantity',
+        description: 'Order individual pens in any quantity you need — type any count when ordering.',
+      },
+      {
+        name: 'Card Holders',
+        image: 'images/other-card-holders.jpg',
+        badge: 'Any Quantity',
+        description: 'Order individual card holders in any quantity you need with custom details.',
+      },
+      {
+        name: 'Keychains',
+        image: 'images/other-keychains.jpg',
+        badge: 'Any Quantity',
+        description: 'Order individual keychains in any quantity you need — no fixed or minimum limit.',
+      },
+    ];
+
+    // Clean fallback markup when an image file is not yet placed in images/
+    function getImageFallbackHTML(label, imagePath) {
+      const safeLabel = label.replace(/</g, '&lt;').replace(/>/g, '&gt;');
+      const safePath = imagePath.replace(/</g, '&lt;').replace(/>/g, '&gt;');
+      return `
+        <div style="display:none;" class="w-full h-full flex-col items-center justify-center p-5 text-center bg-gradient-to-br from-[#F7F8FA] via-white to-[#EEF2F7]">
+          <div class="w-11 h-11 rounded-xl bg-white border border-slate-200 shadow-2xs flex items-center justify-center mb-2.5 text-coral font-display font-extrabold text-lg">
+            Z
+          </div>
+          <p class="font-display font-bold text-navy text-xs sm:text-sm leading-snug">${safeLabel}</p>
+          <p class="text-[10px] text-slate-400 mt-1 break-all">${safePath}</p>
+        </div>
+      `;
+    }
+
+    // Render 7 Fixed Office Gift Packs + Option 8 Custom Box Builder Card
+    function renderGiftPacksSection() {
+      const grid = document.getElementById('gift-packs-grid');
+      if (!grid) return;
+
+      const packCardsHTML = FIXED_OFFICE_PACKS.map((pack, index) => {
+        const itemsListHTML = pack.items
+          .map(
+            (item) =>
+              `<li class="flex items-center gap-2 text-xs text-slate-700"><span class="w-1.5 h-1.5 rounded-full bg-coral shrink-0"></span><span>${item}</span></li>`
+          )
+          .join('');
+
+        return `
+          <article class="bg-white rounded-3xl border border-slate-200/90 shadow-2xs hover:shadow-md transition-all flex flex-col overflow-hidden">
+            <div class="relative aspect-[4/3] bg-studio border-b border-slate-100 overflow-hidden">
+              <img
+                src="${pack.image}"
+                alt="${pack.name}"
+                class="w-full h-full object-cover"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+              />
+              ${getImageFallbackHTML(pack.name, pack.image)}
+              <span class="absolute top-3 left-3 bg-navy text-white font-semibold text-[11px] px-2.5 py-1 rounded-lg">
+                Fixed Gift • ${pack.number}
+              </span>
+            </div>
+
+            <div class="p-5 flex-1 flex flex-col">
+              <h3 class="font-display font-bold text-base sm:text-lg text-navy leading-snug">${pack.name}</h3>
+              <p class="text-[11px] font-medium text-slate-500 mt-1">
+                Default Gift Box base included (not counted as an item)
+              </p>
+
+              <ul class="mt-3 space-y-1.5 flex-1">
+                ${itemsListHTML}
+              </ul>
+
+              <div class="mt-5 pt-3 border-t border-slate-100">
+                <button
+                  type="button"
+                  onclick="openFixedPackModal(${index})"
+                  class="w-full inline-flex items-center justify-center gap-2 bg-navy hover:bg-coral text-white font-semibold text-xs sm:text-sm py-3 px-4 rounded-xl transition-colors"
+                >
+                  <span>Order Pack on WhatsApp</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      // Option 8: Create Your Own Gift Box Builder Card
+      const builderCardHTML = `
+        <article class="bg-white rounded-3xl border-2 border-dashed border-coral/50 shadow-2xs hover:border-coral hover:shadow-md transition-all flex flex-col overflow-hidden">
+          <div class="relative aspect-[4/3] bg-coral-soft/60 border-b border-coral/20 overflow-hidden">
+            <img
+              src="images/gift-custom-builder.jpg"
+              alt="Create Your Own Gift Box"
+              class="w-full h-full object-cover"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            ${getImageFallbackHTML('Create Your Own Gift Box', 'images/gift-custom-builder.jpg')}
+            <span class="absolute top-3 left-3 bg-coral text-white font-bold text-[11px] px-2.5 py-1 rounded-lg">
+              Option 8 • Custom
+            </span>
+          </div>
+
+          <div class="p-5 flex-1 flex flex-col">
+            <h3 class="font-display font-bold text-base sm:text-lg text-navy leading-snug">
+              Create Your Own Gift Box
+            </h3>
+            <p class="text-xs text-slate-600 mt-2 leading-relaxed flex-1">
+              Start with the default presentation gift box base and choose your own combination of items to send via WhatsApp.
+            </p>
+
+            <div class="mt-5 pt-3 border-t border-slate-100">
+              <button
+                type="button"
+                onclick="openCustomBuilderModal()"
+                class="w-full inline-flex items-center justify-center gap-2 bg-coral hover:bg-coral-dark text-white font-semibold text-xs sm:text-sm py-3 px-4 rounded-xl transition-colors"
+              >
+                <span>Build Custom Gift Box</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      `;
+
+      grid.innerHTML = packCardsHTML + builderCardHTML;
+    }
+
+    // Render Standard Product & Occasion Section Grids
+    function renderStandardGrid(containerId, sectionLabel, items) {
+      const grid = document.getElementById(containerId);
+      if (!grid) return;
+
+      grid.innerHTML = items
+        .map(
+          (item) => `
+            <article class="bg-white rounded-3xl border border-slate-200/90 shadow-2xs hover:shadow-md transition-all flex flex-col overflow-hidden">
+              <div class="relative aspect-[4/3] bg-studio border-b border-slate-100 overflow-hidden">
+                <img
+                  src="${item.image}"
+                  alt="${item.name}"
+                  class="w-full h-full object-cover"
+                  onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                />
+                ${getImageFallbackHTML(item.name, item.image)}
+                <span class="absolute top-3 left-3 bg-navy/90 text-white font-semibold text-[11px] px-2.5 py-1 rounded-lg">
+                  ${item.badge}
+                </span>
+              </div>
+
+              <div class="p-5 flex-1 flex flex-col">
+                <h3 class="font-display font-bold text-base sm:text-lg text-navy leading-snug">${item.name}</h3>
+                <p class="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed flex-1">${item.description}</p>
+
+                <div class="mt-5 pt-3 border-t border-slate-100">
+                  <button
+                    type="button"
+                    onclick="openStandardOrderModal('${escapeJS(sectionLabel)}', '${escapeJS(item.name)}')"
+                    class="w-full inline-flex items-center justify-center gap-2 bg-navy hover:bg-coral text-white font-semibold text-xs sm:text-sm py-3 px-4 rounded-xl transition-colors"
+                  >
+                    <span>Order on WhatsApp</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+          `
+        )
+        .join('');
+    }
+
+    // Render "Other" Section Cards (Individual Items with Free Quantity Entry)
+    function renderOtherSection() {
+      const grid = document.getElementById('other-grid');
+      if (!grid) return;
+
+      grid.innerHTML = OTHER_INDIVIDUAL_ITEMS.map(
+        (item, index) => `
+          <article class="bg-white rounded-3xl border border-slate-200/90 shadow-2xs hover:shadow-md transition-all flex flex-col overflow-hidden">
+            <div class="relative aspect-[4/3] bg-studio border-b border-slate-100 overflow-hidden">
+              <img
+                src="${item.image}"
+                alt="${item.name}"
+                class="w-full h-full object-cover"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+              />
+              ${getImageFallbackHTML(item.name, item.image)}
+              <span class="absolute top-3 left-3 bg-coral text-white font-semibold text-[11px] px-2.5 py-1 rounded-lg">
+                ${item.badge}
+              </span>
+            </div>
+
+            <div class="p-5 flex-1 flex flex-col">
+              <h3 class="font-display font-bold text-base text-navy leading-snug">${item.name}</h3>
+              <p class="text-xs text-slate-600 mt-2 leading-relaxed flex-1">${item.description}</p>
+
+              <div class="mt-5 pt-3 border-t border-slate-100">
+                <button
+                  type="button"
+                  onclick="openOtherItemModal(${index})"
+                  class="w-full inline-flex items-center justify-center gap-2 bg-navy hover:bg-coral text-white font-semibold text-xs sm:text-sm py-3 px-4 rounded-xl transition-colors"
+                >
+                  <span>Enter Quantity &amp; Order</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        `
+      ).join('');
+    }
+
+    // Render Checkboxes inside Option 8 Custom Gift Box Builder
+    function renderBuilderCheckboxes() {
+      const container = document.getElementById('builder-items-container');
+      if (!container) return;
+
+      container.innerHTML = CUSTOM_BOX_ITEMS.map(
+        (itemName) => `
+          <label class="flex items-center gap-2.5 p-3 rounded-xl border border-slate-200 hover:border-coral/60 hover:bg-coral-soft/30 cursor-pointer transition-colors text-xs sm:text-sm font-medium text-navy">
+            <input
+              type="checkbox"
+              name="builderItem"
+              value="${itemName}"
+              onchange="updateBuilderSelectedCount()"
+              class="w-4 h-4 rounded accent-coral cursor-pointer"
+            />
+            <span>${itemName}</span>
+          </label>
+        `
+      ).join('');
+    }
+
+    function updateBuilderSelectedCount() {
+      const checked = document.querySelectorAll('input[name="builderItem"]:checked').length;
+      const counter = document.getElementById('builder-selected-count');
+      if (counter) {
+        counter.textContent = `${checked} ${checked === 1 ? 'item' : 'items'} selected`;
+      }
+      if (checked > 0) {
+        document.getElementById('builder-validation-msg').classList.add('hidden');
+      }
+    }
+
+    // Escape strings safely for inline JS attributes
+    function escapeJS(str) {
+      return String(str).replace(/\\/g, '\\\\').replace(/'/g, "\\'");
+    }
+
+    // Current modal context state
+    let activeOrderState = {
+      mode: 'standard', // 'fixed-pack' | 'standard' | 'other-item'
+      category: '',
+      itemName: '',
+      packItems: [],
+    };
+
+    function openFixedPackModal(packIndex) {
+      const pack = FIXED_OFFICE_PACKS[packIndex];
+      if (!pack) return;
+
+      activeOrderState = {
+        mode: 'fixed-pack',
+        category: `Fixed Gift (${pack.number})`,
+        itemName: pack.name,
+        packItems: pack.items,
+      };
+
+      document.getElementById('order-modal-badge').textContent = activeOrderState.category;
+      document.getElementById('order-modal-title').textContent = activeOrderState.itemName;
+      document.getElementById('order-quantity-label').textContent = 'Number of Packs';
+      document.getElementById('order-quantity-note').classList.add('hidden');
+
+      const itemsPanel = document.getElementById('order-pack-items-panel');
+      const itemsList = document.getElementById('order-pack-items-list');
+      itemsList.innerHTML = pack.items.map((i) => `<li>${i}</li>`).join('');
+      itemsPanel.classList.remove('hidden');
+
+      const qtyInput = document.getElementById('order-quantity-input');
+      qtyInput.value = '';
+      qtyInput.placeholder = 'Enter pack quantity';
+      document.getElementById('order-custom-notes').value = '';
+
+      showOrderModal();
+    }
+
+    function openStandardOrderModal(category, itemName) {
+      activeOrderState = {
+        mode: 'standard',
+        category,
+        itemName,
+        packItems: [],
+      };
+
+      document.getElementById('order-modal-badge').textContent = category;
+      document.getElementById('order-modal-title').textContent = itemName;
+      document.getElementById('order-quantity-label').textContent = 'Quantity';
+      document.getElementById('order-quantity-note').classList.add('hidden');
+      document.getElementById('order-pack-items-panel').classList.add('hidden');
+
+      const qtyInput = document.getElementById('order-quantity-input');
+      qtyInput.value = '';
+      qtyInput.placeholder = 'Enter quantity';
+      document.getElementById('order-custom-notes').value = '';
+
+      showOrderModal();
+    }
+
+    function openOtherItemModal(itemIndex) {
+      const item = OTHER_INDIVIDUAL_ITEMS[itemIndex];
+      if (!item) return;
+
+      activeOrderState = {
+        mode: 'other-item',
+        category: 'Other (Individual / Bulk Item)',
+        itemName: item.name,
+        packItems: [],
+      };
+
+      document.getElementById('order-modal-badge').textContent = activeOrderState.category;
+      document.getElementById('order-modal-title').textContent = activeOrderState.itemName;
+      document.getElementById('order-quantity-label').textContent = 'Desired Quantity';
+      document.getElementById('order-quantity-note').classList.remove('hidden');
+      document.getElementById('order-pack-items-panel').classList.add('hidden');
+
+      const qtyInput = document.getElementById('order-quantity-input');
+      qtyInput.value = '';
+      qtyInput.placeholder = 'Type any quantity (e.g. 15, 50, 120)';
+      document.getElementById('order-custom-notes').value = '';
+
+      showOrderModal();
+      setTimeout(() => qtyInput.focus(), 50);
+    }
+
+    function showOrderModal() {
+      const modal = document.getElementById('order-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeOrderModal() {
+      const modal = document.getElementById('order-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function openCustomBuilderModal() {
+      document.querySelectorAll('input[name="builderItem"]').forEach((cb) => {
+        cb.checked = false;
+      });
+      updateBuilderSelectedCount();
+      document.getElementById('builder-validation-msg').classList.add('hidden');
+      document.getElementById('builder-box-qty').value = '';
+      document.getElementById('builder-notes').value = '';
+
+      const modal = document.getElementById('builder-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeCustomBuilderModal() {
+      const modal = document.getElementById('builder-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // Handle Standard / Fixed Pack / "Other" Order Submission to WhatsApp (078 111 7086)
+    document.getElementById('order-modal-form').addEventListener('submit', function (event) {
+      event.preventDefault();
+
+      const quantity = document.getElementById('order-quantity-input').value.trim();
+      const neededBy = document.getElementById('order-needed-by').value.trim();
+      const notes = document.getElementById('order-custom-notes').value.trim();
+
+      const lines = [
+        `Hello Zentra.lk! I would like to place an order:`,
+        ``,
+        `*Section:* ${activeOrderState.category}`,
+        `*Item / Pack:* ${activeOrderState.itemName}`,
+        `*Quantity:* ${quantity}`,
+      ];
+
+      if (activeOrderState.mode === 'fixed-pack' && activeOrderState.packItems.length > 0) {
+        lines.push(`*Base Container:* Default Gift Box (not counted as an item)`);
+        lines.push(`*Pack Contents:* ${activeOrderState.packItems.join(', ')}`);
+      }
+
+      if (activeOrderState.mode === 'other-item') {
+        lines.push(`*Order Type:* Individual / Bulk Quantity from Other`);
+      }
+
+      if (neededBy) {
+        lines.push(`*Needed By:* ${neededBy}`);
+      }
+      if (notes) {
+        lines.push(`*Notes:* ${notes}`);
+      }
+
+      const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join('\n'))}`;
+      window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+      closeOrderModal();
+    });
+
+    // Handle Option 8 Custom Gift Box Builder Submission to WhatsApp (078 111 7086)
+    document.getElementById('builder-form').addEventListener('submit', function (event) {
+      event.preventDefault();
+
+      const selectedItems = Array.from(document.querySelectorAll('input[name="builderItem"]:checked')).map(
+        (el) => el.value
+      );
+
+      if (selectedItems.length === 0) {
+        document.getElementById('builder-validation-msg').classList.remove('hidden');
+        return;
+      }
+
+      const boxQty = document.getElementById('builder-box-qty').value.trim();
+      const neededBy = document.getElementById('builder-needed-by').value.trim();
+      const notes = document.getElementById('builder-notes').value.trim();
+
+      const lines = [
+        `Hello Zentra.lk! I would like to order a *Custom Gift Box* (Option 8):`,
+        ``,
+        `*Base Container:* Default Gift Box (included automatically, not counted as an item)`,
+        `*Selected Items:* ${selectedItems.join(', ')}`,
+        `*Number of Gift Boxes:* ${boxQty}`,
+      ];
+
+      if (neededBy) {
+        lines.push(`*Needed By:* ${neededBy}`);
+      }
+      if (notes) {
+        lines.push(`*Notes:* ${notes}`);
+      }
+
+      const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join('\n'))}`;
+      window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+      closeCustomBuilderModal();
+    });
+
+    // Close modals when clicking outside dialog panel
+    ['order-modal', 'builder-modal'].forEach((modalId) => {
+      const modalEl = document.getElementById(modalId);
+      modalEl.addEventListener('click', function (e) {
+        if (e.target === modalEl) {
+          if (modalId === 'order-modal') closeOrderModal();
+          if (modalId === 'builder-modal') closeCustomBuilderModal();
+        }
+      });
+    });
+
+    // Close modals with Escape key
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') {
+        closeOrderModal();
+        closeCustomBuilderModal();
+      }
+    });
+
+    // Mobile navigation toggle
+    document.getElementById('mobile-menu-toggle').addEventListener('click', function () {
+      const menu = document.getElementById('mobile-menu');
+      const isHidden = menu.classList.contains('hidden');
+      menu.classList.toggle('hidden', !isHidden);
+      this.setAttribute('aria-expanded', String(isHidden));
+    });
+
+    // Initialize all sections on DOM ready
+    document.addEventListener('DOMContentLoaded', function () {
+      document.getElementById('footer-year').textContent = String(new Date().getFullYear());
+
+      renderGiftPacksSection();
+      renderBuilderCheckboxes();
+      renderStandardGrid('tshirts-grid', 'T-Shirts', CATALOG_SECTIONS.tshirts);
+      renderStandardGrid('wristbands-grid', 'Wristbands', CATALOG_SECTIONS.wristbands);
+      renderStandardGrid('mugs-grid', 'Mugs', CATALOG_SECTIONS.mugs);
+      renderStandardGrid('frames-prints-grid', 'Photo Frames & Memory Prints', CATALOG_SECTIONS.framesPrints);
+      renderStandardGrid('graduation-grid', 'Convocation & Graduation Specials', CATALOG_SECTIONS.graduation);
+      renderStandardGrid('occasions-grid', 'Occasions Schedule', CATALOG_SECTIONS.occasions);
+      renderOtherSection();
+    });
+  </script>
+</body>
+</html>
